@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reto Matemático: Cambio, Comparación e Igualación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== PANTALLA DE INICIO ====== -->
+  <div id="screen-start" class="screen active">
+    <div class="stars"></div>
+    <div class="start-card">
+      <span class="trophy-icon">🏆</span>
+      <h1 class="game-title">Reto Matemático</h1>
+      <p class="game-subtitle">Cambio · Comparación · Igualación</p>
+
+      <div class="info-grid">
+        <div class="info-item"><span class="info-icon">❓</span> 8 Preguntas</div>
+        <div class="info-item"><span class="info-icon">🎯</span> Máx. 80 puntos</div>
+        <div class="info-item"><span class="info-icon">✅</span> +10 correcta</div>
+        <div class="info-item"><span class="info-icon">❌</span> −5 incorrecta</div>
+      </div>
+
+      <button class="btn-primary" id="btn-start">🚀 ¡Comenzar Juego!</button>
+    </div>
+  </div>
+
+  <!-- ====== PANTALLA DE JUEGO ====== -->
+  <div id="screen-game" class="screen">
+    <div class="game-header">
+      <div class="progress-wrap">
+        <div class="progress-label">Pregunta <span id="q-current">1</span> de <span id="q-total">8</span></div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div class="score-badge">
+        <span class="score-label">Puntos</span>
+        <span class="score-value" id="score-display">0</span>
+      </div>
+    </div>
+
+    <div class="question-card" id="question-card">
+      <div class="question-tag" id="question-tag">Cambio – Aumento</div>
+      <div class="question-number" id="question-number">Pregunta 1</div>
+      <p class="question-text" id="question-text"></p>
+      <div class="options-grid" id="options-grid"></div>
+      <button class="btn-confirm" id="btn-confirm" disabled>✔ Confirmar Respuesta</button>
+    </div>
+  </div>
+
+  <!-- ====== PANTALLA DE FEEDBACK ====== -->
+  <div id="screen-feedback" class="screen">
+    <div class="feedback-card" id="feedback-card">
+      <span class="feedback-icon" id="feedback-icon"></span>
+      <h2 class="feedback-title" id="feedback-title"></h2>
+      <p class="feedback-msg" id="feedback-msg"></p>
+      <div class="points-gained" id="points-gained"></div>
+      <button class="btn-primary" id="btn-next">Siguiente →</button>
+    </div>
+  </div>
+
+  <!-- ====== PANTALLA FINAL ====== -->
+  <div id="screen-end" class="screen">
+    <div class="stars"></div>
+    <div class="end-card">
+      <span class="end-medal" id="end-medal"></span>
+      <h2 class="end-title" id="end-title"></h2>
+      <div class="final-score-circle">
+        <span class="final-score-num" id="final-score-num">0</span>
+        <span class="final-score-max">/ 80 pts</span>
+      </div>
+      <p class="end-msg" id="end-msg"></p>
+      <div class="end-stats">
+        <div class="stat-item">
+          <span class="stat-val" id="stat-correct">0</span>
+          <span class="stat-label">✅ Correctas</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-val" id="stat-wrong">0</span>
+          <span class="stat-label">❌ Incorrectas</span>
+        </div>
+      </div>
+      <button class="btn-primary" id="btn-restart">🔄 Jugar de Nuevo</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
